@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-11-27T21:11:22.879Z",
+  "updated_at": "2026-12-05T17:16:31.607Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -2417,36 +2417,40 @@
       "uuid": "564408e8-48a1-4ec4-b389-b7f557c84f4a",
       "overall": "LT5",
       "tiers": {
-        "sword": "LT3"
+        "sword": "LT3",
+        "cart": "HT4"
       },
-      "formatted_tag": "§eLT3"
+      "formatted_tag": "§eLT3 §7| §bHT4"
     },
     "sil0mc": {
       "name": "Silomc",
       "uuid": "564408e8-48a1-4ec4-b389-b7f557c84f4a",
       "overall": "LT5",
       "tiers": {
-        "sword": "LT3"
+        "sword": "LT3",
+        "cart": "HT4"
       },
-      "formatted_tag": "§eLT3"
+      "formatted_tag": "§eLT3 §7| §bHT4"
     },
     "564408e848a14ec4b389b7f557c84f4a": {
       "name": "Silomc",
       "uuid": "564408e8-48a1-4ec4-b389-b7f557c84f4a",
       "overall": "LT5",
       "tiers": {
-        "sword": "LT3"
+        "sword": "LT3",
+        "cart": "HT4"
       },
-      "formatted_tag": "§eLT3"
+      "formatted_tag": "§eLT3 §7| §bHT4"
     },
     "564408e8-48a1-4ec4-b389-b7f557c84f4a": {
       "name": "Silomc",
       "uuid": "564408e8-48a1-4ec4-b389-b7f557c84f4a",
       "overall": "LT5",
       "tiers": {
-        "sword": "LT3"
+        "sword": "LT3",
+        "cart": "HT4"
       },
-      "formatted_tag": "§eLT3"
+      "formatted_tag": "§eLT3 §7| §bHT4"
     }
   }
 }
