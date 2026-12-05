@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-05T21:28:48.078Z",
+  "updated_at": "2026-12-05T21:46:53.370Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -1090,10 +1090,10 @@
         "axe": "HT2",
         "mace": "LT3",
         "cart": "HT2",
-        "dia_smp": "HT3",
+        "dia_smp": "LT2",
         "lt_mace": "HT3"
       },
-      "formatted_tag": "§eLT3 §7| §6HT3 §7| §fHT2 §7| §fHT2 §7| §fHT2 §7| §7[§bR§7] §fHT2 §7| §fHT2 §7| §eLT3 §7| §fHT2 §7| §6HT3 §7| §6HT3"
+      "formatted_tag": "§eLT3 §7| §6HT3 §7| §fHT2 §7| §fHT2 §7| §fHT2 §7| §7[§bR§7] §fHT2 §7| §fHT2 §7| §eLT3 §7| §fHT2 §7| §7LT2 §7| §6HT3"
     },
     "39eada9546a3428eb6f7dd60277885f1": {
       "name": "Luxicity",
@@ -1109,10 +1109,10 @@
         "axe": "HT2",
         "mace": "LT3",
         "cart": "HT2",
-        "dia_smp": "HT3",
+        "dia_smp": "LT2",
         "lt_mace": "HT3"
       },
-      "formatted_tag": "§eLT3 §7| §6HT3 §7| §fHT2 §7| §fHT2 §7| §fHT2 §7| §7[§bR§7] §fHT2 §7| §fHT2 §7| §eLT3 §7| §fHT2 §7| §6HT3 §7| §6HT3"
+      "formatted_tag": "§eLT3 §7| §6HT3 §7| §fHT2 §7| §fHT2 §7| §fHT2 §7| §7[§bR§7] §fHT2 §7| §fHT2 §7| §eLT3 §7| §fHT2 §7| §7LT2 §7| §6HT3"
     },
     "torch7007 ht4 uhc": {
       "name": "Torch7007 ht4 UHC",
