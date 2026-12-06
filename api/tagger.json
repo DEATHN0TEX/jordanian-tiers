@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-05T21:46:53.370Z",
+  "updated_at": "2026-12-06T21:39:19.258Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -2451,6 +2451,33 @@
         "cart": "HT4"
       },
       "formatted_tag": "§eLT3 §7| §bHT4"
+    },
+    "bribeeeeee": {
+      "name": "Bribeeeeee",
+      "uuid": "78ee707a-91bf-4834-a045-ade201655295",
+      "overall": "LT5",
+      "tiers": {
+        "mace": "LT3"
+      },
+      "formatted_tag": "§eLT3"
+    },
+    "78ee707a91bf4834a045ade201655295": {
+      "name": "Bribeeeeee",
+      "uuid": "78ee707a-91bf-4834-a045-ade201655295",
+      "overall": "LT5",
+      "tiers": {
+        "mace": "LT3"
+      },
+      "formatted_tag": "§eLT3"
+    },
+    "78ee707a-91bf-4834-a045-ade201655295": {
+      "name": "Bribeeeeee",
+      "uuid": "78ee707a-91bf-4834-a045-ade201655295",
+      "overall": "LT5",
+      "tiers": {
+        "mace": "LT3"
+      },
+      "formatted_tag": "§eLT3"
     }
   }
 }
