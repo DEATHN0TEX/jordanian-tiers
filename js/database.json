@@ -2614,7 +2614,7 @@
       "tiers": {
         "spear_mace": "None",
         "vanilla": "None",
-        "uhc": "LT2",
+        "uhc": "None",
         "pot": "None",
         "nethop": "None",
         "smp": "None",
@@ -2624,7 +2624,7 @@
         "lt_mace": "None",
         "dia_smp": "None",
         "cart": "None",
-        "overall": "HT5"
+        "overall": "None"
       },
       "retired": {},
       "lastSyncCheck": 1797028432517
