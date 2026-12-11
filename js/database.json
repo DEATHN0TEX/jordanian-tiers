@@ -2599,6 +2599,35 @@
       },
       "retired": {},
       "lastSyncCheck": 1796992458577
+    },
+    {
+      "username": "luxiciy",
+      "uuid": "cracked",
+      "nickname": "",
+      "region": "ME",
+      "city": "",
+      "badges": [],
+      "socials": {
+        "discord": "luxicitymc",
+        "youtube": ""
+      },
+      "tiers": {
+        "spear_mace": "None",
+        "vanilla": "None",
+        "uhc": "LT2",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "None",
+        "axe": "None",
+        "mace": "None",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "HT5"
+      },
+      "retired": {},
+      "lastSyncCheck": 1797028432517
     }
   ],
   "testers": [
