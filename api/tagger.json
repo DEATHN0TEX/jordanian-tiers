@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-11T12:24:04.563Z",
+  "updated_at": "2026-12-11T12:34:21.352Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -2486,6 +2486,42 @@
         "mace": "LT3"
       },
       "formatted_tag": "§eLT3"
+    },
+    "x1mm0_0": {
+      "name": "X1MM0_0",
+      "uuid": "8c269e89-2c36-4550-afd3-57124373edda",
+      "overall": "LT5",
+      "tiers": {
+        "spear_mace": "HT4"
+      },
+      "formatted_tag": "§bHT4"
+    },
+    "x1mmo_o": {
+      "name": "X1MM0_0",
+      "uuid": "8c269e89-2c36-4550-afd3-57124373edda",
+      "overall": "LT5",
+      "tiers": {
+        "spear_mace": "HT4"
+      },
+      "formatted_tag": "§bHT4"
+    },
+    "8c269e892c364550afd357124373edda": {
+      "name": "X1MM0_0",
+      "uuid": "8c269e89-2c36-4550-afd3-57124373edda",
+      "overall": "LT5",
+      "tiers": {
+        "spear_mace": "HT4"
+      },
+      "formatted_tag": "§bHT4"
+    },
+    "8c269e89-2c36-4550-afd3-57124373edda": {
+      "name": "X1MM0_0",
+      "uuid": "8c269e89-2c36-4550-afd3-57124373edda",
+      "overall": "LT5",
+      "tiers": {
+        "spear_mace": "HT4"
+      },
+      "formatted_tag": "§bHT4"
     }
   }
 }
