@@ -2570,6 +2570,35 @@
       },
       "retired": {},
       "lastSyncCheck": 1796593157804
+    },
+    {
+      "username": "X1MM0_0",
+      "uuid": "8c269e89-2c36-4550-afd3-57124373edda",
+      "nickname": "",
+      "region": "AS",
+      "city": "",
+      "badges": [],
+      "socials": {
+        "discord": "xim.996",
+        "youtube": ""
+      },
+      "tiers": {
+        "spear_mace": "HT4",
+        "vanilla": "None",
+        "uhc": "None",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "None",
+        "axe": "None",
+        "mace": "None",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "LT5"
+      },
+      "retired": {},
+      "lastSyncCheck": 1796992458577
     }
   ],
   "testers": [
