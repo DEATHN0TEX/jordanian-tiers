@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-11T22:35:25.953Z",
+  "updated_at": "2026-12-13T21:27:16.079Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -1156,7 +1156,7 @@
       "tiers": {
         "spear_mace": "LT2",
         "vanilla": "LT3",
-        "uhc": "LT3",
+        "uhc": "HT3",
         "pot": "LT3",
         "nethop": "LT3",
         "smp": "LT3",
@@ -1167,7 +1167,7 @@
         "cart": "LT3",
         "lt_mace": "LT3"
       },
-      "formatted_tag": "§7LT2 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
+      "formatted_tag": "§7LT2 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
     },
     "325906e028914f04922a6e74c4a5b677": {
       "name": "Hamburble",
@@ -1176,7 +1176,7 @@
       "tiers": {
         "spear_mace": "LT2",
         "vanilla": "LT3",
-        "uhc": "LT3",
+        "uhc": "HT3",
         "pot": "LT3",
         "nethop": "LT3",
         "smp": "LT3",
@@ -1187,7 +1187,7 @@
         "cart": "LT3",
         "lt_mace": "LT3"
       },
-      "formatted_tag": "§7LT2 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
+      "formatted_tag": "§7LT2 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
     },
     "heybaby": {
       "name": "heybaby",
