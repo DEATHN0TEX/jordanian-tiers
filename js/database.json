@@ -889,7 +889,7 @@
       "city": "",
       "badges": [],
       "socials": {
-        "discord": "astoiddestroyer_51989",
+        "discord": "hamburger_meow",
         "youtube": ""
       },
       "tiers": {
@@ -907,7 +907,9 @@
         "cart": "LT3",
         "lt_mace": "LT3"
       },
-      "retired": {},
+      "retired": {
+        "spear_mace": true
+      },
       "lastSyncCheck": 1788909300426
     },
     {
