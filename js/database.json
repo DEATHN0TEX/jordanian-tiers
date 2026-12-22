@@ -2735,7 +2735,9 @@
         "cart": "LT3",
         "lt_mace": "LT3"
       },
-      "retired": {},
+      "retired": {
+      "spear_mace": true,
+      },
       "lastSyncCheck": 1797904738718
     }
   ],
