@@ -189,7 +189,7 @@
         "mace": "LT4",
         "overall": "LT5"
       },
-      "lastSyncCheck": 1791055367309,
+      "lastSyncCheck": 1797905966550,
       "region": "ME",
       "retired": {}
     },
@@ -796,7 +796,7 @@
         "overall": "LT5"
       },
       "retired": {},
-      "lastSyncCheck": 1788724404675
+      "lastSyncCheck": 1797905963938
     },
     {
       "username": "Luxicity",
@@ -827,7 +827,7 @@
       "retired": {
         "sword": true
       },
-      "lastSyncCheck": 1788808228455
+      "lastSyncCheck": 1797905964120
     },
     {
       "username": "Torch7007 ht4 UHC",
@@ -879,7 +879,7 @@
         "overall": "None"
       },
       "retired": {},
-      "lastSyncCheck": 1788822929827
+      "lastSyncCheck": 1797905964313
     },
     {
       "username": "Hamburble",
@@ -908,7 +908,7 @@
         "lt_mace": "None"
       },
       "retired": {},
-      "lastSyncCheck": 1788909300426,
+      "lastSyncCheck": 1797905964492,
       "savedTiers": {
         "spear_mace": "LT2",
         "vanilla": "LT3",
@@ -958,7 +958,7 @@
         "dia_smp": "HT4"
       },
       "retired": {},
-      "lastSyncCheck": 1788974672766
+      "lastSyncCheck": 1797905964669
     },
     {
       "username": "biu_IceEgg_l5j",
@@ -984,7 +984,7 @@
         "overall": "LT5"
       },
       "retired": {},
-      "lastSyncCheck": 1788989633093
+      "lastSyncCheck": 1797905964884
     },
     {
       "username": "biscoffbread",
@@ -1011,7 +1011,7 @@
         "lt_mace": "LT4"
       },
       "retired": {},
-      "lastSyncCheck": 1789059337274
+      "lastSyncCheck": 1797905965088
     },
     {
       "username": "Versilver",
@@ -1039,7 +1039,7 @@
         "cart": "LT3"
       },
       "retired": {},
-      "lastSyncCheck": 1789231870698
+      "lastSyncCheck": 1797905965268
     },
     {
       "username": "XXLmeister",
@@ -1066,7 +1066,7 @@
         "lt_mace": "LT4"
       },
       "retired": {},
-      "lastSyncCheck": 1789399123649
+      "lastSyncCheck": 1797905965447
     },
     {
       "username": "Versilve",
@@ -1122,7 +1122,7 @@
       "retired": {
         "mace": true
       },
-      "lastSyncCheck": 1789673951828
+      "lastSyncCheck": 1797905965620
     },
     {
       "username": "268k_",
@@ -1148,7 +1148,7 @@
         "overall": "LT5"
       },
       "retired": {},
-      "lastSyncCheck": 1789853078451
+      "lastSyncCheck": 1797905965809
     },
     {
       "username": "yrwv",
@@ -1174,7 +1174,7 @@
         "overall": "LT5"
       },
       "retired": {},
-      "lastSyncCheck": 1789857714149
+      "lastSyncCheck": 1797905966011
     },
     {
       "username": "torch7007 uhc   ht4",
@@ -1226,7 +1226,7 @@
         "overall": "LT5"
       },
       "retired": {},
-      "lastSyncCheck": 1790455265976
+      "lastSyncCheck": 1797905966186
     },
     {
       "username": "bismalah_",
@@ -1342,7 +1342,7 @@
         "overall": "LT5"
       },
       "retired": {},
-      "lastSyncCheck": 1790471896690
+      "lastSyncCheck": 1797905966363
     },
     {
       "username": "qPhil",
@@ -1368,7 +1368,7 @@
         "overall": "LT5"
       },
       "retired": {},
-      "lastSyncCheck": 1791068825697
+      "lastSyncCheck": 1797905966758
     },
     {
       "username": "_8mr",
@@ -1394,7 +1394,7 @@
         "overall": "LT5"
       },
       "retired": {},
-      "lastSyncCheck": 1791230772510
+      "lastSyncCheck": 1797905966934
     },
     {
       "username": "ItzAbdullah",
@@ -2721,22 +2721,22 @@
         "youtube": ""
       },
       "tiers": {
-       "spear_mace": "LT2",
+        "spear_mace": "LT2",
         "vanilla": "LT3",
-        "uhc": "HT3",
-        "pot": "LT3",
-        "nethop": "LT3",
-        "smp": "LT3",
-        "sword": "LT2",
-        "axe": "HT3",
-        "mace": "HT3",
-        "overall": "LT3",
-        "dia_smp": "LT3",
-        "cart": "LT3",
-        "lt_mace": "LT3"
+        "uhc": "None",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "None",
+        "axe": "None",
+        "mace": "LT3",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "LT4"
       },
       "retired": {
-      "spear_mace": true,
+        "spear_mace": true
       },
       "lastSyncCheck": 1797904738718
     }
