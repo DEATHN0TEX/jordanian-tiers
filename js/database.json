@@ -2688,6 +2688,35 @@
       },
       "retired": {},
       "lastSyncCheck": 1797798290808
+    },
+    {
+      "username": "766k",
+      "uuid": "7bbdd356-34d5-4a86-aef6-10b0a62e3474",
+      "nickname": "",
+      "region": "ME",
+      "city": "",
+      "badges": [],
+      "socials": {
+        "discord": "",
+        "youtube": ""
+      },
+      "tiers": {
+        "spear_mace": "None",
+        "vanilla": "None",
+        "uhc": "None",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "None",
+        "axe": "None",
+        "mace": "LT3",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "LT5"
+      },
+      "retired": {},
+      "lastSyncCheck": 1797904738718
     }
   ],
   "testers": [
