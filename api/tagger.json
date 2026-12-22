@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-22T02:39:26.774Z",
+  "updated_at": "2026-12-22T02:46:12.582Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -2571,35 +2571,62 @@
     "766k": {
       "name": "766k",
       "uuid": "7bbdd356-34d5-4a86-aef6-10b0a62e3474",
-      "overall": "LT4",
+      "overall": "LT3",
       "tiers": {
         "spear_mace": "RLT2",
         "vanilla": "LT3",
-        "mace": "LT3"
+        "uhc": "HT3",
+        "pot": "LT3",
+        "nethop": "HT3",
+        "smp": "HT3",
+        "sword": "LT2",
+        "axe": "HT3",
+        "mace": "HT3",
+        "dia_smp": "LT3",
+        "cart": "LT3",
+        "lt_mace": "LT3"
       },
-      "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §eLT3"
+      "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §6HT3 §7| §6HT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
     },
     "7bbdd35634d54a86aef610b0a62e3474": {
       "name": "766k",
       "uuid": "7bbdd356-34d5-4a86-aef6-10b0a62e3474",
-      "overall": "LT4",
+      "overall": "LT3",
       "tiers": {
         "spear_mace": "RLT2",
         "vanilla": "LT3",
-        "mace": "LT3"
+        "uhc": "HT3",
+        "pot": "LT3",
+        "nethop": "HT3",
+        "smp": "HT3",
+        "sword": "LT2",
+        "axe": "HT3",
+        "mace": "HT3",
+        "dia_smp": "LT3",
+        "cart": "LT3",
+        "lt_mace": "LT3"
       },
-      "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §eLT3"
+      "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §6HT3 §7| §6HT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
     },
     "7bbdd356-34d5-4a86-aef6-10b0a62e3474": {
       "name": "766k",
       "uuid": "7bbdd356-34d5-4a86-aef6-10b0a62e3474",
-      "overall": "LT4",
+      "overall": "LT3",
       "tiers": {
         "spear_mace": "RLT2",
         "vanilla": "LT3",
-        "mace": "LT3"
+        "uhc": "HT3",
+        "pot": "LT3",
+        "nethop": "HT3",
+        "smp": "HT3",
+        "sword": "LT2",
+        "axe": "HT3",
+        "mace": "HT3",
+        "dia_smp": "LT3",
+        "cart": "LT3",
+        "lt_mace": "LT3"
       },
-      "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §eLT3"
+      "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §6HT3 §7| §6HT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
     }
   }
 }
