@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-22T02:46:12.582Z",
+  "updated_at": "2026-12-22T02:49:32.297Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -662,8 +662,8 @@
       },
       "formatted_tag": "§eLT3 §7| §3LT4 §7| §bHT4"
     },
-    "irypro": {
-      "name": "iRYPro",
+    "ryla02": {
+      "name": "Ryla02",
       "uuid": "5d575d8216214b5ab2605fa4594ec827",
       "overall": "LT5",
       "tiers": {
@@ -672,8 +672,8 @@
       },
       "formatted_tag": "§eLT3 §7| §bHT4"
     },
-    "irypr0": {
-      "name": "iRYPro",
+    "rylao2": {
+      "name": "Ryla02",
       "uuid": "5d575d8216214b5ab2605fa4594ec827",
       "overall": "LT5",
       "tiers": {
@@ -683,7 +683,7 @@
       "formatted_tag": "§eLT3 §7| §bHT4"
     },
     "5d575d8216214b5ab2605fa4594ec827": {
-      "name": "iRYPro",
+      "name": "Ryla02",
       "uuid": "5d575d8216214b5ab2605fa4594ec827",
       "overall": "LT5",
       "tiers": {
@@ -2240,8 +2240,8 @@
       "tiers": {},
       "formatted_tag": ""
     },
-    "ybepo": {
-      "name": "yBepo",
+    "diveboost": {
+      "name": "Diveboost",
       "uuid": "77829a88-c3e3-4789-91e5-31fd11c72853",
       "overall": "LT5",
       "tiers": {
@@ -2249,8 +2249,8 @@
       },
       "formatted_tag": "§bHT4"
     },
-    "ybep0": {
-      "name": "yBepo",
+    "diveb00st": {
+      "name": "Diveboost",
       "uuid": "77829a88-c3e3-4789-91e5-31fd11c72853",
       "overall": "LT5",
       "tiers": {
@@ -2259,7 +2259,7 @@
       "formatted_tag": "§bHT4"
     },
     "77829a88c3e3478991e531fd11c72853": {
-      "name": "yBepo",
+      "name": "Diveboost",
       "uuid": "77829a88-c3e3-4789-91e5-31fd11c72853",
       "overall": "LT5",
       "tiers": {
@@ -2268,7 +2268,7 @@
       "formatted_tag": "§bHT4"
     },
     "77829a88-c3e3-4789-91e5-31fd11c72853": {
-      "name": "yBepo",
+      "name": "Diveboost",
       "uuid": "77829a88-c3e3-4789-91e5-31fd11c72853",
       "overall": "LT5",
       "tiers": {
