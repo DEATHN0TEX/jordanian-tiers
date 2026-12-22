@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-22T14:20:33.795Z",
+  "updated_at": "2026-12-22T14:22:01.586Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -21,14 +21,14 @@
         "pot": "LT5",
         "nethop": "LT5",
         "smp": "HT4",
-        "sword": "LT4",
+        "sword": "HT4",
         "axe": "LT4",
         "mace": "LT3",
         "dia_smp": "LT4",
         "cart": "LT3",
         "lt_mace": "HT4"
       },
-      "formatted_tag": "§6HT3 §7| §eLT3 §7| §bHT4 §7| §8LT5 §7| §8LT5 §7| §bHT4 §7| §3LT4 §7| §3LT4 §7| §eLT3 §7| §3LT4 §7| §eLT3 §7| §bHT4"
+      "formatted_tag": "§6HT3 §7| §eLT3 §7| §bHT4 §7| §8LT5 §7| §8LT5 §7| §bHT4 §7| §bHT4 §7| §3LT4 §7| §eLT3 §7| §3LT4 §7| §eLT3 §7| §bHT4"
     },
     "deathnote_": {
       "name": "DEATHN0TE_",
@@ -41,14 +41,14 @@
         "pot": "LT5",
         "nethop": "LT5",
         "smp": "HT4",
-        "sword": "LT4",
+        "sword": "HT4",
         "axe": "LT4",
         "mace": "LT3",
         "dia_smp": "LT4",
         "cart": "LT3",
         "lt_mace": "HT4"
       },
-      "formatted_tag": "§6HT3 §7| §eLT3 §7| §bHT4 §7| §8LT5 §7| §8LT5 §7| §bHT4 §7| §3LT4 §7| §3LT4 §7| §eLT3 §7| §3LT4 §7| §eLT3 §7| §bHT4"
+      "formatted_tag": "§6HT3 §7| §eLT3 §7| §bHT4 §7| §8LT5 §7| §8LT5 §7| §bHT4 §7| §bHT4 §7| §3LT4 §7| §eLT3 §7| §3LT4 §7| §eLT3 §7| §bHT4"
     },
     "43681bb8b2c34cd4affd385f71b4395f": {
       "name": "DEATHN0TE_",
@@ -61,14 +61,14 @@
         "pot": "LT5",
         "nethop": "LT5",
         "smp": "HT4",
-        "sword": "LT4",
+        "sword": "HT4",
         "axe": "LT4",
         "mace": "LT3",
         "dia_smp": "LT4",
         "cart": "LT3",
         "lt_mace": "HT4"
       },
-      "formatted_tag": "§6HT3 §7| §eLT3 §7| §bHT4 §7| §8LT5 §7| §8LT5 §7| §bHT4 §7| §3LT4 §7| §3LT4 §7| §eLT3 §7| §3LT4 §7| §eLT3 §7| §bHT4"
+      "formatted_tag": "§6HT3 §7| §eLT3 §7| §bHT4 §7| §8LT5 §7| §8LT5 §7| §bHT4 §7| §bHT4 §7| §3LT4 §7| §eLT3 §7| §3LT4 §7| §eLT3 §7| §bHT4"
     },
     "43681bb8-b2c3-4cd4-affd-385f71b4395f": {
       "name": "DEATHN0TE_",
@@ -81,14 +81,14 @@
         "pot": "LT5",
         "nethop": "LT5",
         "smp": "HT4",
-        "sword": "LT4",
+        "sword": "HT4",
         "axe": "LT4",
         "mace": "LT3",
         "dia_smp": "LT4",
         "cart": "LT3",
         "lt_mace": "HT4"
       },
-      "formatted_tag": "§6HT3 §7| §eLT3 §7| §bHT4 §7| §8LT5 §7| §8LT5 §7| §bHT4 §7| §3LT4 §7| §3LT4 §7| §eLT3 §7| §3LT4 §7| §eLT3 §7| §bHT4"
+      "formatted_tag": "§6HT3 §7| §eLT3 §7| §bHT4 §7| §8LT5 §7| §8LT5 §7| §bHT4 §7| §bHT4 §7| §3LT4 §7| §eLT3 §7| §3LT4 §7| §eLT3 §7| §bHT4"
     },
     "sk_sager": {
       "name": "SK_sager",
