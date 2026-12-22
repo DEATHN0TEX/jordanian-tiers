@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-22T14:22:01.586Z",
+  "updated_at": "2026-12-22T20:30:29.734Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -2627,6 +2627,42 @@
         "lt_mace": "LT3"
       },
       "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §6HT3 §7| §6HT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
+    },
+    "droppedbydrop": {
+      "name": "droppedbydrop",
+      "uuid": "6962e171-6eb3-4dd4-bd2e-e1ba872f3aea",
+      "overall": "LT5",
+      "tiers": {
+        "sword": "HT3"
+      },
+      "formatted_tag": "§6HT3"
+    },
+    "dr0ppedbydr0p": {
+      "name": "droppedbydrop",
+      "uuid": "6962e171-6eb3-4dd4-bd2e-e1ba872f3aea",
+      "overall": "LT5",
+      "tiers": {
+        "sword": "HT3"
+      },
+      "formatted_tag": "§6HT3"
+    },
+    "6962e1716eb34dd4bd2ee1ba872f3aea": {
+      "name": "droppedbydrop",
+      "uuid": "6962e171-6eb3-4dd4-bd2e-e1ba872f3aea",
+      "overall": "LT5",
+      "tiers": {
+        "sword": "HT3"
+      },
+      "formatted_tag": "§6HT3"
+    },
+    "6962e171-6eb3-4dd4-bd2e-e1ba872f3aea": {
+      "name": "droppedbydrop",
+      "uuid": "6962e171-6eb3-4dd4-bd2e-e1ba872f3aea",
+      "overall": "LT5",
+      "tiers": {
+        "sword": "HT3"
+      },
+      "formatted_tag": "§6HT3"
     }
   }
 }
