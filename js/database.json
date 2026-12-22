@@ -2739,6 +2739,35 @@
         "spear_mace": true
       },
       "lastSyncCheck": 1797904738718
+    },
+    {
+      "username": "droppedbydrop",
+      "uuid": "6962e171-6eb3-4dd4-bd2e-e1ba872f3aea",
+      "nickname": "",
+      "region": "ME",
+      "city": "",
+      "badges": [],
+      "socials": {
+        "discord": "",
+        "youtube": ""
+      },
+      "tiers": {
+        "spear_mace": "None",
+        "vanilla": "None",
+        "uhc": "None",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "HT3",
+        "axe": "None",
+        "mace": "None",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "LT5"
+      },
+      "retired": {},
+      "lastSyncCheck": 1797971428186
     }
   ],
   "testers": [
