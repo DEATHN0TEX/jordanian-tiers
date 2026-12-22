@@ -2721,19 +2721,19 @@
         "youtube": ""
       },
       "tiers": {
-        "spear_mace": "None",
+       "spear_mace": "LT2",
         "vanilla": "LT3",
-        "uhc": "None",
-        "pot": "None",
-        "nethop": "None",
-        "smp": "None",
-        "sword": "None",
-        "axe": "None",
-        "mace": "LT3",
-        "lt_mace": "None",
-        "dia_smp": "None",
-        "cart": "None",
-        "overall": "LT5"
+        "uhc": "HT3",
+        "pot": "LT3",
+        "nethop": "LT3",
+        "smp": "LT3",
+        "sword": "LT2",
+        "axe": "HT3",
+        "mace": "HT3",
+        "overall": "LT3",
+        "dia_smp": "LT3",
+        "cart": "LT3",
+        "lt_mace": "LT3"
       },
       "retired": {},
       "lastSyncCheck": 1797904738718
