@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-22T02:00:23.952Z",
+  "updated_at": "2026-12-22T02:01:02.057Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -1152,42 +1152,16 @@
     "hamburble": {
       "name": "Hamburble",
       "uuid": "325906e028914f04922a6e74c4a5b677",
-      "overall": "LT3",
-      "tiers": {
-        "spear_mace": "RLT2",
-        "vanilla": "LT3",
-        "uhc": "HT3",
-        "pot": "LT3",
-        "nethop": "LT3",
-        "smp": "LT3",
-        "sword": "LT2",
-        "axe": "HT3",
-        "mace": "HT3",
-        "dia_smp": "LT3",
-        "cart": "LT3",
-        "lt_mace": "LT3"
-      },
-      "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
+      "overall": "None",
+      "tiers": {},
+      "formatted_tag": ""
     },
     "325906e028914f04922a6e74c4a5b677": {
       "name": "Hamburble",
       "uuid": "325906e028914f04922a6e74c4a5b677",
-      "overall": "LT3",
-      "tiers": {
-        "spear_mace": "RLT2",
-        "vanilla": "LT3",
-        "uhc": "HT3",
-        "pot": "LT3",
-        "nethop": "LT3",
-        "smp": "LT3",
-        "sword": "LT2",
-        "axe": "HT3",
-        "mace": "HT3",
-        "dia_smp": "LT3",
-        "cart": "LT3",
-        "lt_mace": "LT3"
-      },
-      "formatted_tag": "§7[§bR§7] §7LT2 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3 §7| §7LT2 §7| §6HT3 §7| §6HT3 §7| §eLT3 §7| §eLT3 §7| §eLT3"
+      "overall": "None",
+      "tiers": {},
+      "formatted_tag": ""
     },
     "heybaby": {
       "name": "heybaby",
