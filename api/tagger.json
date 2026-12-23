@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-22T20:30:29.734Z",
+  "updated_at": "2026-12-23T23:20:27.968Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -2663,6 +2663,33 @@
         "sword": "HT3"
       },
       "formatted_tag": "§6HT3"
+    },
+    "ryxqx": {
+      "name": "RyxqX",
+      "uuid": "6fd08a12-2b52-41e8-8beb-a90147040d2d",
+      "overall": "LT5",
+      "tiers": {
+        "spear_mace": "LT5"
+      },
+      "formatted_tag": "§8LT5"
+    },
+    "6fd08a122b5241e88beba90147040d2d": {
+      "name": "RyxqX",
+      "uuid": "6fd08a12-2b52-41e8-8beb-a90147040d2d",
+      "overall": "LT5",
+      "tiers": {
+        "spear_mace": "LT5"
+      },
+      "formatted_tag": "§8LT5"
+    },
+    "6fd08a12-2b52-41e8-8beb-a90147040d2d": {
+      "name": "RyxqX",
+      "uuid": "6fd08a12-2b52-41e8-8beb-a90147040d2d",
+      "overall": "LT5",
+      "tiers": {
+        "spear_mace": "LT5"
+      },
+      "formatted_tag": "§8LT5"
     }
   }
 }
