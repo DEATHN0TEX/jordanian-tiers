@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-25T00:52:53.611Z",
+  "updated_at": "2026-12-25T18:36:17.934Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -2688,6 +2688,15 @@
       "overall": "LT5",
       "tiers": {
         "spear_mace": "LT5"
+      },
+      "formatted_tag": "§8LT5"
+    },
+    "zentagamma": {
+      "name": "zentagamma",
+      "uuid": "cracked",
+      "overall": "LT5",
+      "tiers": {
+        "mace": "LT5"
       },
       "formatted_tag": "§8LT5"
     }
