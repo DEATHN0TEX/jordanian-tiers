@@ -2584,14 +2584,34 @@
         "smp": "None",
         "sword": "None",
         "axe": "None",
+        "mace": "None",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "None"
+      },
+      "retired": {},
+      "lastSyncCheck": 1797907769807,
+      "savedTiers": {
+        "spear_mace": "None",
+        "vanilla": "None",
+        "uhc": "None",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "None",
+        "axe": "None",
         "mace": "LT3",
         "lt_mace": "None",
         "dia_smp": "None",
         "cart": "None",
         "overall": "LT5"
       },
-      "retired": {},
-      "lastSyncCheck": 1797907769807
+      "savedRetired": {},
+      "restricted": true,
+      "restrictedAt": 1798225917888,
+      "restrictedBy": "59ci",
+      "restrictionReason": "No reason provided"
     },
     {
       "username": "X1MM0_0",
