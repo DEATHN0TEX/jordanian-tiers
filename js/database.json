@@ -2846,6 +2846,35 @@
       },
       "retired": {},
       "lastSyncCheck": 1798223776783
+    },
+    {
+      "username": "YASS_ADHAM",
+      "uuid": "465340cb-f13c-4c15-a59a-e4c3e84ecc80",
+      "nickname": "",
+      "region": "ME",
+      "city": "",
+      "badges": [],
+      "socials": {
+        "discord": "00_yassin_00_05064",
+        "youtube": ""
+      },
+      "tiers": {
+        "spear_mace": "None",
+        "vanilla": "LT4",
+        "uhc": "None",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "None",
+        "axe": "None",
+        "mace": "None",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "LT5"
+      },
+      "retired": {},
+      "lastSyncCheck": 1798303278985
     }
   ],
   "testers": [
