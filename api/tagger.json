@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-25T19:11:59.405Z",
+  "updated_at": "2026-12-26T15:58:29.933Z",
   "players": {
     "7007": {
       "name": "7007",
@@ -2282,11 +2282,12 @@
       "overall": "LT4",
       "tiers": {
         "spear_mace": "HT3",
+        "vanilla": "LT3",
         "smp": "HT3",
         "sword": "LT3",
         "mace": "HT3"
       },
-      "formatted_tag": "§6HT3 §7| §6HT3 §7| §eLT3 §7| §6HT3"
+      "formatted_tag": "§6HT3 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §6HT3"
     },
     "l0llyp0pc0rn": {
       "name": "lollypopcorn",
@@ -2294,11 +2295,12 @@
       "overall": "LT4",
       "tiers": {
         "spear_mace": "HT3",
+        "vanilla": "LT3",
         "smp": "HT3",
         "sword": "LT3",
         "mace": "HT3"
       },
-      "formatted_tag": "§6HT3 §7| §6HT3 §7| §eLT3 §7| §6HT3"
+      "formatted_tag": "§6HT3 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §6HT3"
     },
     "9e69e34598804712ba2b77ce86018de1": {
       "name": "lollypopcorn",
@@ -2306,11 +2308,12 @@
       "overall": "LT4",
       "tiers": {
         "spear_mace": "HT3",
+        "vanilla": "LT3",
         "smp": "HT3",
         "sword": "LT3",
         "mace": "HT3"
       },
-      "formatted_tag": "§6HT3 §7| §6HT3 §7| §eLT3 §7| §6HT3"
+      "formatted_tag": "§6HT3 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §6HT3"
     },
     "9e69e345-9880-4712-ba2b-77ce86018de1": {
       "name": "lollypopcorn",
@@ -2318,11 +2321,12 @@
       "overall": "LT4",
       "tiers": {
         "spear_mace": "HT3",
+        "vanilla": "LT3",
         "smp": "HT3",
         "sword": "LT3",
         "mace": "HT3"
       },
-      "formatted_tag": "§6HT3 §7| §6HT3 §7| §eLT3 §7| §6HT3"
+      "formatted_tag": "§6HT3 §7| §eLT3 §7| §6HT3 §7| §eLT3 §7| §6HT3"
     },
     "ziad_21xw": {
       "name": "ZIAD_21XW",
