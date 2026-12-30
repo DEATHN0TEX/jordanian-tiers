@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="g" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f5e8ff"/>
+      <stop offset="30%" stop-color="#c084fc"/>
+      <stop offset="66%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#6b21a8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- flared stem -->
+  <path d="M243 332 L269 332 L279 430 C281 442 287 450 293 456 Q297 462 287 462 L225 462 Q215 462 219 456 C225 450 231 442 233 430 Z" fill="url(#g)"/>
+  <!-- spade body -->
+  <path d="M256 44 C256 44 88 176 88 278 C88 341 137 384 196 384 C224 384 246 370 256 350 C266 370 288 384 316 384 C375 384 424 341 424 278 C424 176 256 44 256 44 Z" fill="url(#g)"/>
+  <!-- soft rim -->
+  <path d="M256 44 C256 44 88 176 88 278 C88 341 137 384 196 384 C224 384 246 370 256 350 C266 370 288 384 316 384 C375 384 424 341 424 278 C424 176 256 44 256 44 Z" fill="none" stroke="#f5e8ff" stroke-opacity="0.32" stroke-width="4"/>
+  <!-- vector A -->
+  <path d="M256 184 L322 326 L296 326 L279 308 L233 308 L216 326 L190 326 Z M256 234 L277 290 L235 290 Z" fill="#ffffff" fill-opacity="0.96" fill-rule="evenodd"/>
+</svg>

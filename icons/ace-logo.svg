@@ -1,42 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" shape-rendering="geometricPrecision">
   <defs>
-    <!-- Purple gradient for the spade -->
-    <linearGradient id="spadeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e9d5ff"/>
-      <stop offset="35%" stop-color="#c084fc"/>
-      <stop offset="72%" stop-color="#9333ea"/>
-      <stop offset="100%" stop-color="#6b21a8"/>
+    <linearGradient id="light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#dbc8ff"/>
+      <stop offset="100%" stop-color="#b07df8"/>
     </linearGradient>
+    <linearGradient id="dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="55%" stop-color="#5b21b6"/>
+      <stop offset="100%" stop-color="#2a0a45"/>
+    </linearGradient>
+    <clipPath id="shape">
+      <path d="M256 44 C256 44 88 176 88 278 C88 341 137 384 196 384 C224 384 246 370 256 350 C266 370 288 384 316 384 C375 384 424 341 424 278 C424 176 256 44 256 44 Z"/>
+      <path d="M243 332 L269 332 L279 430 C281 442 287 450 293 456 Q297 462 287 462 L225 462 Q215 462 219 456 C225 450 231 442 233 430 Z"/>
+    </clipPath>
   </defs>
 
-  <!-- Spade stem: narrow column with a flared foot (behind the body) -->
-  <path d="M242 340
-           L270 340
-           L280 438
-           C282 448 288 454 292 458
-           Q294 462 288 462
-           L224 462
-           Q218 462 220 458
-           C224 454 230 448 232 438
-           Z"
-        fill="url(#spadeGrad)"
-        stroke="#e9d5ff" stroke-width="5" stroke-opacity="0.55" stroke-linejoin="round"/>
+  <g clip-path="url(#shape)">
+    <rect x="0" y="0" width="256" height="512" fill="url(#light)"/>
+    <rect x="256" y="0" width="256" height="512" fill="url(#dark)"/>
+    <path d="M256 30 L276 470 L258 470 Z" fill="#ffffff" fill-opacity="0.34"/>
+  </g>
 
-  <!-- Spade body: symmetric top point, round lobes, crisp V notch -->
-  <path d="M256 40
-           C256 40 84 178 84 282
-           C84 344 134 386 194 386
-           C222 386 244 372 256 350
-           C268 372 290 386 318 386
-           C378 386 428 344 428 282
-           C428 178 256 40 256 40 Z"
-        fill="url(#spadeGrad)"
-        stroke="#e9d5ff" stroke-width="5" stroke-opacity="0.55"
-        stroke-linejoin="miter" stroke-miterlimit="10"/>
-
-  <!-- Crisp vector "A" (no font rendering / blur) -->
-  <path d="M256 188
-           L316 322 L292 322 L276 306 L236 306 L220 322 L196 322 Z
-           M256 232 L276 288 L236 288 Z"
-        fill="#ffffff" fill-opacity="0.95" fill-rule="evenodd"/>
+  <path d="M256 184 L322 326 L296 326 L279 308 L233 308 L216 326 L190 326 Z M256 234 L277 290 L235 290 Z" fill="#ffffff" fill-opacity="0.95" fill-rule="evenodd"/>
 </svg>

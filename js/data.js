@@ -13,7 +13,7 @@ const INITIAL_GAMEMODES = [
     id: "spear_mace",
     name: "Spear/Mace",
     description: "Combines high-damage Mace strikes with custom Spear thrusts and lunges. Requires advanced range control.",
-    icon: `<img src="icons/spear.svg" alt="Spear/Mace" class="gm-icon-img spear-icon-img">`,
+    icon: `<img src="icons/spear.svg?v=3" alt="Spear/Mace" class="gm-icon-img spear-icon-img">`,
     rules: `Standard Arena (20x20 blocks).
 Gear:
 - 1x Diamond Helmet (Protection IV)

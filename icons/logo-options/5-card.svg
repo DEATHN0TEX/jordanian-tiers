@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="55%" stop-color="#5b21b6"/>
+      <stop offset="100%" stop-color="#2e0b52"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="100" y="44" width="312" height="424" rx="34" fill="url(#card)" stroke="#e9d5ff" stroke-opacity="0.45" stroke-width="5"/>
+
+  <g transform="translate(256 238) scale(0.72) translate(-256 -256)">
+    <path d="M243 332 L269 332 L279 430 C281 442 287 450 293 456 Q297 462 287 462 L225 462 Q215 462 219 456 C225 450 231 442 233 430 Z" fill="#ffffff"/>
+    <path d="M256 44 C256 44 88 176 88 278 C88 341 137 384 196 384 C224 384 246 370 256 350 C266 370 288 384 316 384 C375 384 424 341 424 278 C424 176 256 44 256 44 Z" fill="#ffffff"/>
+    <path d="M256 184 L322 326 L296 326 L279 308 L233 308 L216 326 L190 326 Z M256 234 L277 290 L235 290 Z" fill="#4c1d95" fill-rule="evenodd"/>
+  </g>
+
+  <!-- tier pips -->
+  <g fill="#ffffff" fill-opacity="0.92">
+    <rect x="198" y="424" width="14" height="14" rx="2" transform="rotate(45 205 431)"/>
+    <rect x="248" y="420" width="20" height="20" rx="2" transform="rotate(45 258 430)"/>
+    <rect x="302" y="416" width="26" height="26" rx="2" transform="rotate(45 315 429)"/>
+  </g>
+</svg>

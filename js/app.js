@@ -9,6 +9,15 @@ let editorSearchQuery = "";
 let isEditorModeActive = false;
 let databaseFileHandle = null;
 
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 // --- SKIN CACHE BUSTING ---
 // Generates a fresh timestamp per page load so skin/username changes show immediately
 let SKIN_CACHE_BUSTER = Date.now();
@@ -457,7 +466,7 @@ const LEGACY_TIER_POINTS = {
 };
 
 // Returns total points for a player across all gamemodes (excluding overall key)
-// Max possible: 11 gamemodes × 60 pts = 660 pts
+// Max possible: 12 gamemodes × 60 pts = 720 pts
 function calculateTotalPoints(playerTiers) {
   let total = 0;
   for (const gmId in playerTiers) {
@@ -469,7 +478,7 @@ function calculateTotalPoints(playerTiers) {
 }
 
 // Derives the Overall tier badge from total point score
-// Thresholds scaled against 11-gamemode max of 660 pts
+// Thresholds scaled against 12-gamemode max of 720 pts
 function calculateOverallTier(playerTiers) {
   const total = calculateTotalPoints(playerTiers);
   if (total === 0)   return "None";
@@ -784,8 +793,8 @@ function createColumnPlayerCard(player, tier) {
   }
 
   card.innerHTML = `
-    <img class="column-player-avatar" src="${avatarUrl}" alt="${player.username}" data-skin-id="${skinId}" onerror="handleBustError(this, 64)">
-    <span class="column-player-name">${player.username}</span>
+    <img class="column-player-avatar" src="${avatarUrl}" alt="${escapeHtml(player.username)}" data-skin-id="${escapeHtml(skinId)}" onerror="handleBustError(this, 64)">
+    <span class="column-player-name">${escapeHtml(player.username)}</span>
     <div class="column-player-right">
       ${chevronSVG}
     </div>
@@ -812,7 +821,7 @@ function createOverallRankRow(player, pts, rank) {
         <img src="${shimmerSvg}" class="lb-top3-shimmer-svg" alt="Rank ${rank}">
       </div>
       <span class="lb-top3-num">${rank}.</span>
-      <img class="lb-top3-body" src="${bustUrl}" alt="${player.username}" data-skin-id="${skinId}" onerror="handleBustError(this, 256)">
+      <img class="lb-top3-body" src="${bustUrl}" alt="${escapeHtml(player.username)}" data-skin-id="${escapeHtml(skinId)}" onerror="handleBustError(this, 256)">
     </div>
   `;
 
@@ -856,7 +865,7 @@ function createOverallRankRow(player, pts, rank) {
     ${badgeHTML}
     <div class="lb-player-cell no-avatar">
       <div class="lb-player-info">
-        <span class="lb-player-name">${player.username}</span>
+        <span class="lb-player-name">${escapeHtml(player.username)}</span>
         <span class="lb-player-title ${titleInfo.tierClass}">
           <svg class="lb-title-icon" viewBox="0 0 24 24" fill="currentColor">
             ${titleInfo.iconSvg}
@@ -893,14 +902,14 @@ function createPlayerCard(player) {
 
   let detailsHTML = `
     <div class="player-avatar-wrapper">
-      <img class="player-avatar" src="${avatarUrl}" alt="${player.username}" data-skin-id="${skinId}" onerror="handleBustError(this, 128)">
+      <img class="player-avatar" src="${avatarUrl}" alt="${escapeHtml(player.username)}" data-skin-id="${escapeHtml(skinId)}" onerror="handleBustError(this, 128)">
     </div>
     <div class="player-info">
-      <span class="player-name">${player.username}</span>
+      <span class="player-name">${escapeHtml(player.username)}</span>
       <span class="player-subtext">
-        <span>${player.nickname || "Player"}</span>
-        <span class="player-city-dot">â€¢</span>
-        <span>${player.city}</span>
+        <span>${escapeHtml(player.nickname || "Player")}</span>
+        <span class="player-city-dot">•</span>
+        <span>${escapeHtml(player.city || "")}</span>
       </span>
     </div>
   `;
@@ -972,7 +981,7 @@ function openPlayerModal(player) {
   document.getElementById("profile-username").textContent = player.username;
   document.getElementById("profile-nickname").textContent = player.nickname ? `"${player.nickname}"` : "";
   const cityElem = document.getElementById("profile-city");
-  if (cityElem) cityElem.textContent = player.city ? `${player.city}, Jordan` : "";
+  if (cityElem) cityElem.textContent = player.city ? player.city : "";
 
   const totalPts = calculateTotalPoints(player.tiers);
   const titleInfo = getPlayerTitle(totalPts);
@@ -1171,12 +1180,12 @@ function openInfoModal() {
 
       card.innerHTML = `
         <div class="tester-avatar-wrapper">
-          <img class="tester-avatar" src="${headUrl}" alt="${tester.name}" onerror="handleBustError(this, 64)">
+          <img class="tester-avatar" src="${headUrl}" alt="${escapeHtml(tester.name)}" onerror="handleBustError(this, 64)">
         </div>
         <div class="tester-info">
-          <span class="tester-name">${tester.name}</span>
-          <span class="tester-role">${tester.role}</span>
-          <span class="tester-status">Tests: ${tester.gamemodes.join(", ")}</span>
+          <span class="tester-name">${escapeHtml(tester.name)}</span>
+          <span class="tester-role">${escapeHtml(tester.role)}</span>
+          <span class="tester-status">Tests: ${escapeHtml((tester.gamemodes || []).join(", "))}</span>
           <div class="tester-status-wrapper">
             <span class="status-dot ${isOnline ? "online" : "offline"}"></span>
             <span class="status-text ${isOnline ? "online" : "offline"}">${isOnline ? "Online" : "Offline"}</span>
@@ -1278,11 +1287,11 @@ function renderEditorPlayersList() {
     const avatarUrl = skinUrl(`https://visage.surgeplay.com/bust/48/${encodeURIComponent(skinId)}`);
 
     item.innerHTML = `
-      <img class="editor-player-avatar" src="${avatarUrl}" alt="${player.username}" data-skin-id="${skinId}" onerror="handleBustError(this, 48)">
-      <span class="editor-player-name">${player.username} ${player.nickname ? `(${player.nickname})` : ""} <span class="lb-region-badge" style="font-size:0.65rem; padding: 2px 5px; margin-left: 4px;">${(player.region || 'EU').toUpperCase()}</span></span>
+      <img class="editor-player-avatar" src="${avatarUrl}" alt="${escapeHtml(player.username)}" data-skin-id="${escapeHtml(skinId)}" onerror="handleBustError(this, 48)">
+      <span class="editor-player-name">${escapeHtml(player.username)} ${player.nickname ? `(${escapeHtml(player.nickname)})` : ""} <span class="lb-region-badge" style="font-size:0.65rem; padding: 2px 5px; margin-left: 4px;">${escapeHtml((player.region || 'EU').toUpperCase())}</span></span>
       <div class="editor-player-actions">
-        <button class="btn-edit-action" data-username="${player.username}">Edit</button>
-        <button class="btn-delete-action" data-username="${player.username}">Delete</button>
+        <button class="btn-edit-action" data-username="${escapeHtml(player.username)}">Edit</button>
+        <button class="btn-delete-action" data-username="${escapeHtml(player.username)}">Delete</button>
       </div>
     `;
 
@@ -1321,7 +1330,7 @@ function startPlayerEdit(index) {
   const regionEl = document.getElementById("form-region");
   if (regionEl) regionEl.value = player.region || "EU";
   const cityEl = document.getElementById("form-city");
-  if (cityEl) cityEl.value = player.city || "Amman";
+  if (cityEl) cityEl.value = player.city || "";
   document.getElementById("form-discord").value = (player.socials && player.socials.discord) || "";
   document.getElementById("form-youtube").value = (player.socials && player.socials.youtube) || "";
   document.getElementById("form-badges").value = player.badges ? player.badges.join(", ") : "";
@@ -1353,7 +1362,7 @@ async function savePlayer(event) {
     const nickname = document.getElementById("form-nickname").value.trim();
     const region = document.getElementById("form-region") ? document.getElementById("form-region").value : "EU";
     const cityEl = document.getElementById("form-city");
-    const city = cityEl ? cityEl.value : "Amman";
+    const city = cityEl ? cityEl.value : "";
     const discord = document.getElementById("form-discord").value.trim();
     const youtube = document.getElementById("form-youtube").value.trim();
     const badgesInput = document.getElementById("form-badges").value.trim();
@@ -1381,7 +1390,7 @@ async function savePlayer(event) {
     let uuid = "";
     let fetched = false;
 
-    // Try fetching UUID
+    // Try fetching UUID (only mark as cracked if API explicitly responds OK and says not found)
     try {
       const res = await fetch(`https://playerdb.co/api/player/minecraft/${encodeURIComponent(username)}`);
       if (res.ok) {
@@ -1389,13 +1398,10 @@ async function savePlayer(event) {
         if (data && data.success && data.data && data.data.player) {
           uuid = data.data.player.id;
           fetched = true;
-        } else {
+        } else if (data && data.success === false) {
           uuid = "cracked";
           fetched = true;
         }
-      } else {
-        uuid = "cracked";
-        fetched = true;
       }
     } catch (e) {
       console.warn("Failed to fetch UUID on save:", e);
@@ -1510,14 +1516,14 @@ function renderEditorTestersList() {
     const isOnline = tester.online === true;
 
     item.innerHTML = `
-      <img class="editor-player-avatar" src="${avatarUrl}" alt="${tester.name}" onerror="handleBustError(this, 48)">
+      <img class="editor-player-avatar" src="${avatarUrl}" alt="${escapeHtml(tester.name)}" onerror="handleBustError(this, 48)">
       <div class="editor-player-name" style="display:flex; flex-direction:column;">
-        <span style="font-weight:600; font-size:0.82rem;">${tester.name}</span>
-        <span style="font-size:0.68rem; color:var(--text-muted);">${tester.role} (${isOnline ? "Online" : "Offline"})</span>
+        <span style="font-weight:600; font-size:0.82rem;">${escapeHtml(tester.name)}</span>
+        <span style="font-size:0.68rem; color:var(--text-muted);">${escapeHtml(tester.role)} (${isOnline ? "Online" : "Offline"})</span>
       </div>
       <div class="editor-player-actions">
         <button class="btn-edit-tester" data-index="${index}">Edit</button>
-        <button class="btn-delete-tester" data-name="${tester.name}">Delete</button>
+        <button class="btn-delete-tester" data-name="${escapeHtml(tester.name)}">Delete</button>
       </div>
     `;
 
@@ -1645,7 +1651,7 @@ function exportDatabase() {
   document.body.appendChild(downloadAnchor);
   downloadAnchor.click();
   downloadAnchor.remove();
-  showToast("âœ… Exported acetiers_database.json - You can import this back anytime!");
+  showToast("✅ Exported acetiers_database.json - You can import this back anytime!");
 }
 
 async function saveDatabaseFile() {
@@ -1697,7 +1703,7 @@ function showImportConfirmation(data) {
   let previewHTML = `<strong>${data.players ? data.players.length : 0} Players:</strong><br>`;
   if (data.players && data.players.length > 0) {
     data.players.forEach(p => {
-      previewHTML += `â€¢ ${p.username}<br>`;
+      previewHTML += `• ${escapeHtml(p.username)}<br>`;
     });
   } else {
     previewHTML += `(none)<br>`;
@@ -1706,7 +1712,7 @@ function showImportConfirmation(data) {
   previewHTML += `<br><strong>${data.testers ? data.testers.length : 0} Testers:</strong><br>`;
   if (data.testers && data.testers.length > 0) {
     data.testers.forEach(t => {
-      previewHTML += `â€¢ ${t.name} (${t.role})<br>`;
+      previewHTML += `• ${escapeHtml(t.name)} (${escapeHtml(t.role)})<br>`;
     });
   } else {
     previewHTML += `(none)<br>`;
@@ -1734,18 +1740,18 @@ function confirmImport() {
     document.getElementById("import-confirm-modal").classList.add("hidden");
     pendingImportData = null;
     
-    showToast("âœ… Database imported and saved successfully!");
+    showToast("✅ Database imported and saved successfully!");
   } catch (err) {
     alert("Error importing database: " + err.message);
     pendingImportData = null;
   }
 }
 
-function resetDatabase() {
+async function resetDatabase() {
   if (confirm("WARNING: This will delete all customized edits and restore the preloaded player list. Proceed?")) {
     localStorage.removeItem("acetiers_players");
     localStorage.removeItem("acetiers_testers");
-    loadDatabase();
+    await loadDatabase();
     renderEditorPlayersList();
     renderEditorTestersList();
     renderTierList();

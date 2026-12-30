@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="45%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+    <mask id="cut">
+      <rect width="512" height="512" fill="#000000"/>
+      <g transform="translate(256 262) scale(0.70) translate(-256 -256)">
+        <path d="M256 44 C256 44 88 176 88 278 C88 341 137 384 196 384 C224 384 246 370 256 350 C266 370 288 384 316 384 C375 384 424 341 424 278 C424 176 256 44 256 44 Z" fill="#ffffff"/>
+        <path d="M243 332 L269 332 L279 430 C281 442 287 450 293 456 Q297 462 287 462 L225 462 Q215 462 219 456 C225 450 231 442 233 430 Z" fill="#ffffff"/>
+        <path d="M256 184 L322 326 L296 326 L279 308 L233 308 L216 326 L190 326 Z M256 234 L277 290 L235 290 Z" fill="#000000" fill-rule="evenodd"/>
+      </g>
+    </mask>
+  </defs>
+
+  <!-- app-icon style tile -->
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="#ffffff" mask="url(#cut)"/>
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="4"/>
+</svg>
