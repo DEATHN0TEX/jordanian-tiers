@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2026-12-31T16:21:36.966Z",
+  "updated_at": "2026-12-31T18:32:52.120Z",
   "players": {
     "deathn0te_": {
       "name": "DEATHN0TE_",
@@ -2330,9 +2330,9 @@
       "uuid": "cracked",
       "overall": "LT5",
       "tiers": {
-        "mace": "LT5"
+        "mace": "LT4"
       },
-      "formatted_tag": "§8LT5"
+      "formatted_tag": "§3LT4"
     },
     "yass_adham": {
       "name": "YASS_ADHAM",
