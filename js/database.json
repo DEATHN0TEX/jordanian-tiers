@@ -2933,6 +2933,35 @@
       },
       "retired": {},
       "lastSyncCheck": 1798822233208
+    },
+    {
+      "username": "AlienOverdose",
+      "uuid": "87f15130-029f-4b4f-a19e-d0095ec5c79c",
+      "nickname": "",
+      "region": "EU",
+      "city": "",
+      "badges": [],
+      "socials": {
+        "discord": "",
+        "youtube": ""
+      },
+      "tiers": {
+        "spear_mace": "None",
+        "vanilla": "None",
+        "uhc": "None",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "None",
+        "axe": "None",
+        "mace": "HT5",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "LT5"
+      },
+      "retired": {},
+      "lastSyncCheck": 1798835299799
     }
   ],
   "testers": [
