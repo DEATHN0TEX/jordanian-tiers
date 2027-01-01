@@ -2904,6 +2904,35 @@
       },
       "retired": {},
       "lastSyncCheck": 1798731045920
+    },
+    {
+      "username": "elmeriizz",
+      "uuid": "086d765f-8557-4644-aebb-110d9d2ef601",
+      "nickname": "",
+      "region": "EU",
+      "city": "",
+      "badges": [],
+      "socials": {
+        "discord": "",
+        "youtube": ""
+      },
+      "tiers": {
+        "spear_mace": "None",
+        "vanilla": "None",
+        "uhc": "None",
+        "pot": "None",
+        "nethop": "None",
+        "smp": "None",
+        "sword": "None",
+        "axe": "None",
+        "mace": "LT5",
+        "lt_mace": "None",
+        "dia_smp": "None",
+        "cart": "None",
+        "overall": "LT5"
+      },
+      "retired": {},
+      "lastSyncCheck": 1798822233208
     }
   ],
   "testers": [
