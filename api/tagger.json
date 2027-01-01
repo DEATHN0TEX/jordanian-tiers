@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "AceTiers Tier Tagger API",
-  "updated_at": "2027-01-01T16:50:34.292Z",
+  "updated_at": "2027-01-01T20:28:20.932Z",
   "players": {
     "deathn0te_": {
       "name": "DEATHN0TE_",
@@ -2414,6 +2414,42 @@
         "mace": "LT5"
       },
       "formatted_tag": "§8LT5"
+    },
+    "alienoverdose": {
+      "name": "AlienOverdose",
+      "uuid": "87f15130-029f-4b4f-a19e-d0095ec5c79c",
+      "overall": "LT5",
+      "tiers": {
+        "mace": "HT5"
+      },
+      "formatted_tag": "§8HT5"
+    },
+    "alien0verd0se": {
+      "name": "AlienOverdose",
+      "uuid": "87f15130-029f-4b4f-a19e-d0095ec5c79c",
+      "overall": "LT5",
+      "tiers": {
+        "mace": "HT5"
+      },
+      "formatted_tag": "§8HT5"
+    },
+    "87f15130029f4b4fa19ed0095ec5c79c": {
+      "name": "AlienOverdose",
+      "uuid": "87f15130-029f-4b4f-a19e-d0095ec5c79c",
+      "overall": "LT5",
+      "tiers": {
+        "mace": "HT5"
+      },
+      "formatted_tag": "§8HT5"
+    },
+    "87f15130-029f-4b4f-a19e-d0095ec5c79c": {
+      "name": "AlienOverdose",
+      "uuid": "87f15130-029f-4b4f-a19e-d0095ec5c79c",
+      "overall": "LT5",
+      "tiers": {
+        "mace": "HT5"
+      },
+      "formatted_tag": "§8HT5"
     }
   }
 }
